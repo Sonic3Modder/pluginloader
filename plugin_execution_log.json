@@ -1,0 +1,15 @@
+{
+  "plugin_info": {
+    "name": "JSON Writer Plugin",
+    "version": "1.0.0",
+    "description": "Demonstrates writing complex data to JSON files",
+    "game_type": "Data Management",
+    "download_link": "https://github.com/your-repo/json-writer-plugin",
+    "target_game": "All Games"
+  },
+  "execution_data": {
+    "games_added": 3,
+    "total_games_in_list": 14,
+    "game_path": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "games": [
+    {
+      "name": "Control",
+      "appid": 870780,
+      "launcher": "steam",
+      "vdf_number": 870780,
+      "description": "The Hiss is in the FBC",
+      "nexus_mod_loader_link": "https://www.nexusmods.com/control/mods/",
+      "file_extensions": []
+    }
+  ]
+}
